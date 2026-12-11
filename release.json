@@ -1,25 +1,25 @@
 {
   "version": "v2.4",
-  "source_sha": "59e6e51909f4ff98604e0b2c23c15b425c09fe8e",
-  "built_at_utc": "2026-10-29T08:53:42.511027Z",
-  "country_count": 116,
-  "article_count": 108,
+  "source_sha": "a63a400a9817060740427c83f8de63d4a5471009",
+  "built_at_utc": "2026-12-11T06:44:39.221210Z",
+  "country_count": 135,
+  "article_count": 127,
   "content_counts": {
     "zh-CN": {
-      "countries": 116,
-      "articles": 108
+      "countries": 135,
+      "articles": 127
     },
     "en": {
-      "countries": 116,
-      "articles": 108
+      "countries": 135,
+      "articles": 127
     }
   },
-  "map_count": 166,
+  "map_count": 190,
   "map_counts": {
-    "zh-CN": 83,
-    "en": 83
+    "zh-CN": 95,
+    "en": 95
   },
-  "flag_count": 160,
+  "flag_count": 178,
   "map_distribution": {
     "project_authorized": true,
     "third_party_license_independently_verified": false,
@@ -27,19 +27,20 @@
   },
   "adaptations": [
     "root index redirects to web-demo/v22-preview while preserving search and hash",
-    "map display is enabled only after all 83 Chinese and 83 English manifest PNGs are copied and hashed",
+    "map display is enabled only after all 95 Chinese and 95 English manifest PNGs are copied and hashed",
     "region-manifest font.path is normalized to a non-machine identifier; map statuses, predecessors, images, tags, crops and markers are unchanged",
     "local Mod provenance paths are reduced to mod-relative paths and source line offsets are removed",
     "linked project research records are copied as sanitized static source pages"
   ],
-  "sanitized_provenance_fields": 32921,
+  "sanitized_provenance_fields": 36005,
   "public_source_navigation_pages": {
-    "pages": 128,
+    "pages": 158,
     "rewritten_articles": {
-      "zh-CN": 88,
-      "en": 104
+      "zh-CN": 104,
+      "en": 121
     }
   },
+  "release_contract": "top100-135",
   "immutable_git_blob_checks": [
     {
       "path": "web-demo/v22-preview/scoring.mjs",
